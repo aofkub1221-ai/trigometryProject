@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="th" lang="eng">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ชุดเครื่องมือตรีโกณมิติ</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="trigonmetry.png">
+</head>
+<body>
+
+    <header class="main-header">
+        <h1>ชุดเครื่องมือตรีโกณมิติ</h1>
+        <p>เครื่องคำนวณที่ครอบคลุมทุกฟังก์ชันตรีโกณมิติ</p>
+    </header>
+    <div class="description">
+        <h2 class="card-title">กฎของโคไซน์และกฏของไซน์</h2>
+        <h5>กฏของโคไซน์</h5>
+        <p>กฎของโคไซ หรือ Cosine Rule (กฎโคไซน์) เป็นสูตรในตรีโกณมิติที่ใช้หาความยาวด้าน หรือมุมของสามเหลี่ยมใด ๆ (ไม่จำเป็นต้องเป็นสามเหลี่ยมมุมฉาก) โดยความสัมพันธ์คือ</p>
+        <p>A ^ 2 = B ^ 2 + C ^ 2 - 2ab CosC</p>
+        <P>โดยที่</P>
+        <ul>
+            <li>a,b,c = ความยาวด้านของสามเหลี่ยม (ด้าน C ตรงข้ามมุม C)</li>
+            <li>C = มุมที่อยู่ตรงข้ามด้าน C</li>
+        </ul>
+    </div>
+    <div class="description">
+        <p>ชุดเครื่องมือตรีโกณมิตินี้ ช่วยให้คุณสามารถคำนวณค่าต่างๆ ได้อย่างครบวงจร ตั้งแต่ฟังก์ชันพื้นฐาน, ฟังก์ชันผกผัน, ฟังก์ชันไฮเพอร์โบลิก ไปจนถึงการวิเคราะห์สามเหลี่ยมโดยละเอียด เครื่องมือนี้ถูกออกแบบมาเพื่อทำให้การคำนวณของคุณง่ายขึ้นและช่วยให้คุณเข้าใจความสัมพันธ์ทางตรีโกณมิติได้ดีขึ้น</p>
+
+        <h5>วิธีใช้เครื่องคิดเลขฟังก์ชัน (มาตรฐานและไฮเพอร์โบลิก)</h5>
+        <p>1. เลือกฟังก์ชันที่ต้องการ (เช่น sin, cos, sinh) จากเมนูตัวเลือก</p>
+        <p>2. ป้อนค่ามุมเป็น **องศา** ในช่องป้อนข้อมูล</p>
+        <p>3. คลิกปุ่ม <strong>คำนวณ</strong> เพื่อดูผลลัพธ์</p>
+
+        <h5>วิธีใช้เครื่องคิดเลขฟังก์ชันผกผัน</h5>
+        <p>1. เลือกฟังก์ชันผกผัน (เช่น sin⁻¹, acosh) จากเมนูตัวเลือก</p>
+        <p>2. ป้อนค่าตัวเลขที่คุณต้องการหามุม (เช่น 0.5)</p>
+        <p>3. คลิกปุ่ม <strong>คำนวณ</strong> เพื่อหามุม ซึ่งผลลัพธ์จะแสดงเป็นองศาและเรเดียน (ในรูปเศษส่วนของ π หากเป็นไปได้)</p>
+
+        <h5>วิธีใช้เครื่องคำนวณสามเหลี่ยม</h5>
+        <p>1. ป้อนค่าที่ทราบอย่างน้อย 3 ค่า ลงในช่องด้าน (a, b, c) และมุม (A, B, C) โดย **ต้องมีค่าด้านอย่างน้อย 1 ค่า**</p>
+        <p>2. คลิกปุ่ม <strong>วิเคราะห์สามเหลี่ยม</strong> เพื่อคำนวณหาทุกด้านและทุกมุมที่เหลือ พร้อมทั้งพื้นที่และเส้นรอบรูป</p>
+
+        <h5>การแสดงผลลัพธ์</h5>
+        <p>ผลลัพธ์จะแสดงด้วยความแม่นยำสูง สำหรับมุมจะแสดงทั้งในหน่วยองศาและเรเดียนเพื่อความสะดวกในการใช้งานทางคณิตศาสตร์และฟิสิกส์</p>
+
+        <h5>ข้อควรทราบสำคัญ</h5>
+        <ul>
+            <li>ตรวจสอบให้แน่ใจว่ามุมที่คุณป้อนมีหน่วยเป็น **องศา**</li>
+            <li>เครื่องคิดเลขใช้ค่าคงที่ทางคณิตศาสตร์ เช่น ค่าพาย (π) เพื่อให้ได้ผลลัพธ์ที่แม่นยำ</li>
+            <li>หากคุณป้อนค่าที่เกินขอบเขตสำหรับฟังก์ชันผกผันบางตัว (เช่น sin⁻¹ สำหรับค่านอกช่วง -1 ถึง 1) ผลลัพธ์อาจไม่สามารถหาค่าได้</li>
+            <li>สำหรับการคำนวณสามเหลี่ยม หากค่าที่ป้อนไม่สามารถสร้างเป็นรูปสามเหลี่ยมได้ (เช่น ด้าน a + b ≤ c) จะมีข้อความแจ้งเตือน</li>
+        </ul>
+        <h5>การแสดงผลลัพธ์</h5>
+        <p>ผลลัพธ์จะแสดงด้วยความแม่นยำสูง สำหรับมุมจะแสดงทั้งในหน่วยองศาและเรเดียนเพื่อความสะดวกในการใช้งานทางคณิตศาสตร์และฟิสิกส์</p>
+
+        <h5>เกี่ยวกับตรีโกณมิติ</h5>
+        <p>ตรีโกณมิติเป็นสาขาหนึ่งของคณิตศาสตร์ที่ศึกษาความสัมพันธ์ระหว่างมุมและด้านของรูปสามเหลี่ยม มีการใช้งานอย่างกว้างขวางในสาขาต่างๆ เช่น ฟิสิกส์ วิศวกรรมศาสตร์ และดาราศาสตร์</p>
+
+        <p>เราหวังว่าชุดเครื่องมือนี้จะทำให้การคำนวณทางตรีโกณมิติง่ายและมีประสิทธิภาพมากขึ้น!</p>
+    </div>
+    <div class="card-container">
+        <h2 class="card-title">ฟังก์ชันตรีโกณมิติและไฮเพอร์โบลิก</h2>
+        <div class="input-group mb-3">
+            <select id="operation" class="form-select custom-select">
+                <option value="sin">sin (Sine)</option>
+                <option value="cos">cos (Cosine)</option>
+                <option value="tan">tan (Tangent)</option>
+                <option value="csc">csc (Cosecant)</option>
+                <option value="sec">sec (Secant)</option>
+                <option value="cot">cot (Cotangent)</option>
+                <option value="sinh">sinh (Hyperbolic Sine)</option>
+                <option value="cosh">cosh (Hyperbolic Cosine)</option>
+                <option value="tanh">tanh (Hyperbolic Tangent)</option>
+            </select>
+            <input type="number" id="angle" class="form-control custom-input" placeholder="ป้อนค่ามุม (องศา)">
+            <button class="btn btn-custom" onclick="calculate()">คำนวณ</button>
+        </div>
+        <p class="result" id="result"></p>
+        <hr class="custom-hr">
+        <h2 class="card-title">ฟังก์ชันตัวผกผันตรีโกณมิติและไฮเพอร์โบลิก</h2>
+        <div class="input-group mb-3">
+            <select id="inverseOperation" class="form-select custom-select">
+                <option value="asin">sin⁻¹ (arcsin)</option>
+                <option value="acos">cos⁻¹ (arccos)</option>
+                <option value="atan">tan⁻¹ (arctan)</option>
+                <option value="acsc">csc⁻¹ (arccsc)</option>
+                <option value="asec">sec⁻¹ (arcsec)</option>
+                <option value="acot">cot⁻¹ (arccot)</option>
+                <option value="asinh">sinh⁻¹ (arsinh)</option>
+                <option value="acosh">cosh⁻¹ (arcosh)</option>
+                <option value="atanh">tanh⁻¹ (artanh)</option>
+            </select>
+            <input type="number" id="inverseValue" class="form-control custom-input" placeholder="ป้อนค่า">
+            <button class="btn btn-custom-secondary" onclick="calculateInverse()">คำนวณ</button>
+        </div>
+        <p class="result" id="inverseResult"></p>
+    </div>
+
+    <div class="card-container">
+        <h2 class="card-title">เครื่องคำนวณสามเหลี่ยม 🔺</h2>
+        <p class="card-subtitle">ป้อนค่าที่ทราบ 3 ค่า (ต้องมีอย่างน้อย 1 ด้าน)</p>
+        <div class="triangle-inputs">
+            <div class="input-group">
+                <span class="input-group-text custom-span">ด้าน a</span>
+                <input type="number" id="sideA" class="form-control custom-input" placeholder="ตรงข้ามมุม A">
+            </div>
+            <div class="input-group">
+                <span class="input-group-text custom-span">มุม A (°)</span>
+                <input type="number" id="angleA" class="form-control custom-input">
+            </div>
+            <div class="input-group">
+                <span class="input-group-text custom-span">ด้าน b</span>
+                <input type="number" id="sideB" class="form-control custom-input" placeholder="ตรงข้ามมุม B">
+            </div>
+            <div class="input-group">
+                <span class="input-group-text custom-span">มุม B (°)</span>
+                <input type="number" id="angleB" class="form-control custom-input">
+            </div>
+            <div class="input-group">
+                <span class="input-group-text custom-span">ด้าน c</span>
+                <input type="number" id="sideC" class="form-control custom-input" placeholder="ตรงข้ามมุม C">
+            </div>
+            <div class="input-group">
+                <span class="input-group-text custom-span">มุม C (°)</span>
+                <input type="number" id="angleC" class="form-control custom-input">
+            </div>
+        </div>
+        <button class="btn btn-custom-tertiary w-100 mt-3" onclick="calculateTriangle()">วิเคราะห์สามเหลี่ยม</button>
+        <div id="triangleResult" class="result-box text-start mt-3">ผลลัพท์</div>
+    </div>
+    
+    <div class="card-container">
+        <h2 class="card-title">ตัวแปลงหน่วยมุม ↔️</h2>
+        <div class="input-group">
+            <input type="number" id="unitValue" class="form-control custom-input" placeholder="ป้อนค่าที่ต้องการแปลง">
+            <select id="conversionType" class="form-select custom-select">
+                <option value="degToRad">องศา → เรเดียน</option>
+                <option value="radToDeg">เรเดียน → องศา</option>
+            </select>
+            <button  class="btn btn-custom" onclick="convertUnits()">แปลงหน่วย</button>
+        </div>
+        <p class="result" id="converterResult"></p>
+    </div>
+   
+    </div>
+
+    <footer>
+        <p>&copy; นายปิติณัฐ สุขจร</p>
+    </footer>
+     <div class="card-container">
+        
+        <div class="text-center mt-3">
+             <p>หากมีข้อผิดพลาดหรือคำแนะนำใดๆ สามารถแจ้งได้ที่ 
+                <a href="mailto:aofkub1221@gmail.com">aofkub1221@gmail.com</a>
+            </p>
+            
+            <div class="text-center mt-4">
+                <button class="thankyou" onclick="Aofkub()">thank you for ussing my app</button>
+            </div>
+        </div>
+       
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+<!-- ความใช้งานง่ายขอตัวแอพ -->
+
+
+
+
+
+
+
